@@ -67,7 +67,7 @@ describe('Authentication (e2e)', () => {
       return request(app.getHttpServer())
         .post('/auth/register')
         .send({
-          email: 'invalid-email',
+          email: 'invalid-email', 
           name: 'Test',
           password: 'password123',
         })

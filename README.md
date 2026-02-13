@@ -1,4 +1,4 @@
-# Challenge Backend Typescript
+# Challenge Backend Typescript (Penjelasan Pattern dan Postman Test Case)
 > Made by Bonifasius Raditya Pandu Hendrianto
 
 ## Pattern: Modular Architecture with Domain Driven Design (DDD) principles  
@@ -37,3 +37,42 @@ npm run format
 # Lint code
 npm run lint
 ```
+
+## Test Case
+
+### [POST] /auth/register (email belum terdaftar)
+![picture 0](https://i.imgur.com/G4yFMwH.png)  
+
+### [POST] /auth/register (email sudah terdaftar)
+![picture 1](https://i.imgur.com/ysH9AYt.png)  
+
+### [POST] /auth/login (berhasil)
+![picture 2](https://i.imgur.com/Js1aN2d.png)  
+
+### [POST] /auth/login (gagal)
+![picture 3](https://i.imgur.com/FCsScee.png)  
+![picture 4](https://i.imgur.com/tFs3NR1.png)  
+
+## [GET] /users (token session valid)
+![picture 5](https://i.imgur.com/zfHFZ4C.png)  
+
+### [GET] /users (token session invalid)
+![picture 6](https://i.imgur.com/KTrZq5W.png)  
+
+## [GET] /posts (cek post)
+![picture 7](https://i.imgur.com/Mydrxzt.png)  
+
+## [GET] /posts/:id (cek post sesuai id post nya)
+![picture 8](https://i.imgur.com/Q1f0PoQ.png)  
+
+## [GET] /posts/my-posts (cek post sesuai token session)
+![picture 10](https://i.imgur.com/gUNFJ3D.png)  
+
+## [POST] /posts (buat post baru)
+![picture 9](https://i.imgur.com/KRKw1kX.png)  
+
+## [PATCH] /posts/:id (update post)
+![picture 11](https://i.imgur.com/g9lU8Gj.png)  
+
+## [DELETE] /posts/:id (hapus post)
+![picture 12](https://i.imgur.com/LBXMCFr.png)  
